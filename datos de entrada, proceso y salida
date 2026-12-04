@@ -1,0 +1,10 @@
+# datos de entrada #
+  ingeso el nombre y el telefono del cliente ,selecciono la cantidad del pizzas , el tamaño , los ingredientes extras y el tipo de entrega.
+
+# proceso # 
+  realizo los calculos automaticamente segun las opciones seleccionadas.
+  sumo el precio de las pizzas y los ingredientes adicionales y aplico el descuento o recargo correspondiente.
+
+# datos de salida #
+  muestro el subtotal el descuento aplicado el recargo por entrega y el total final que debe pagar el cliente.
+
